@@ -8,3 +8,8 @@ def list_note () :
         for n in notes :
             print(n)
     print("votre liste est vide !")
+
+def del_note () :
+    notes.pop()
+
+    
